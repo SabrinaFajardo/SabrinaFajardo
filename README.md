@@ -1,7 +1,9 @@
-## Hi there 👋
+## Hi, I'm Sabrina 👋
+CS (HCI) + Cognitive Science @ UChicago '28 · I design and build interfaces people actually enjoy using.
 
-- 😄 Pronouns: she/her
-- 🏫 School I Attend: University of Chicago
-- 📖 Focus of Study: Computer Science, Cognitive Science
-- 📫 How to reach me: Sabrina Fajardo on LinkdIn
-- 📇 Projects Completed: programming for high school FRC robotics team, app making and website design in AP Comp Sci Principles, terminal card game with a team, terminal chess variant game, robot programming at UChicago's HRI Lab
+- 🤖 Redesigned the Temi robot's face animations & UI at UChicago's Human-Robot Interaction Lab
+- 🎮 Building an 8-bit RPG in Unity (C#) with hand-drawn pixel art
+- 🎨 Painter, illustrator, and ceramicist. Visual design shows up in everything I build
+- 🔎 Looking for Summer 2027 UI/UX and front-end internships
+
+**Portfolio:** sabrinafajardo.github.io · **LinkedIn:** https://www.linkedin.com/in/sabrina-fajardo-110404325/
